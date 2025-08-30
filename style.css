@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    /* background-color:#548687 ; */
+    text-align: center;
+    background-color: #4A4063;
+    color: #fff;
+    padding: 2vmin;
+}
+.container{
+    height:70vh; /* 70% of viewport height  */
+   display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    /* background-color: red; */
+}
+.game{
+    height:60vmin; /* 60% of the smaller viewport dimension i.e. if width is smaller, 60% of the width and vice versa  
+    In this case, 60% of the container(which height is 70 vh(which is smaller than widht of container) only, and height of game will be 60% of the container
+    */
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+    font-size: 8vmin;
+    color: #191913;
+    background-color: #fff;
+
+}
+
+#reset-btn{
+    padding: 1em;
+    font-size: 1.25rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+}
+
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+}
+
+#msg{
+    color: #fffc7f;
+    font-size: 5vmin;
+}
+.msg-container{
+    height: 100vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide{
+    display: none;
+}
